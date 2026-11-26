@@ -263,13 +263,18 @@ def main():
     works = [get(f"{API}/works/{w['cms_id']}") for w in listing]
     works.sort(key=lambda w: (w.get("certified_at") or "", w["cms_id"]))
 
+    # URLs stables : si une page existe déjà pour cette œuvre, on garde son adresse
+    # même si le titre a été amélioré (Google a déjà appris cette URL).
+    existing = {f.stem.rsplit("-", 1)[-1]: f.stem for f in OUT.glob("*.html") if f.stem != "index"}
+
     seen, kept = {}, []
     for w in works:
         key = (clean(w["title"]).lower(), clean(w.get("description")).lower())
         if key in seen:      # doublon exact : on n'indexe qu'une fiche
             continue
         seen[key] = w["cms_id"]
-        kept.append((w, slugify(w["title"], w["cms_id"])))
+        suffix = w["cms_id"].split("-")[-1].lower()
+        kept.append((w, existing.get(suffix) or slugify(w["title"], w["cms_id"])))
 
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.html"):
