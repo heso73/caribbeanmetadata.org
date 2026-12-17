@@ -74,6 +74,7 @@
           { href: 'lab.html',          label: 'Language Lab' },
           { href: 'collaborate.html',  label: 'Collaborer' },
           { href: 'contact.html',      label: 'Contact' },
+          { href: 'https://heso73.github.io/pa-a-pa/', label: 'Pa a Pa : tester son projet d\'entreprise' },
           { href: 'articles.html',     label: 'Articles' },
         ]},
         { title: 'Ressources', links: [
@@ -108,6 +109,7 @@
           { href: 'lab-en.html',         label: 'Language Lab' },
           { href: 'collaborate-en.html', label: 'Collaborate' },
           { href: 'contact-en.html',     label: 'Contact' },
+          { href: 'https://heso73.github.io/pa-a-pa/caribbean/', label: 'Pa a Pa: free Caribbean business test' },
         ]},
         { title: 'Resources', links: [
           { href: 'resources.html',      label: 'White Paper' },
@@ -141,6 +143,7 @@
           { href: 'lab-es.html',         label: 'Language Lab' },
           { href: 'collaborate-es.html', label: 'Colaborar' },
           { href: 'contact-es.html',     label: 'Contacto' },
+          { href: 'https://heso73.github.io/pa-a-pa/caribbean/es/', label: 'Pa a Pa: herramienta para emprendedores' },
         ]},
         { title: 'Recursos', links: [
           { href: 'CMS_WhitePaper_v1.0.pdf', label: 'White Paper' },
